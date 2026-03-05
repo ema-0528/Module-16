@@ -28,8 +28,33 @@
 // const fol = komola.split(',');
 // console.log(fol);
 
-const realfriends = [ 'rahima', 'korima', 'jorima', 'torima', 'porima' ];
-console.log(realfriends.join(','));
-console.log(realfriends.join('/'));
-console.log(realfriends.join('||'));
-console.log(realfriends.join('-'));
+//*******join*****/ 
+
+// const realfriends = [ 'rahima', 'korima', 'jorima', 'torima', 'porima' ];
+// console.log(realfriends.join(','));
+// console.log(realfriends.join('/'));
+// console.log(realfriends.join('||'));
+// console.log(realfriends.join('-'));
+
+// ***********concat***************
+
+// const first = 'tahmina';
+// const last = 'ema';
+// // const fullname = first + last;
+// const fullname = first+ ' ' +last;
+// console.log(fullname);
+// console.log(first + last);
+// console.log(first+ ' ' +last);
+// const fullname2 = first.concat(' ').concat(last);
+// console.log(fullname2);
+
+// ***********includes***************
+
+// const nam = 'tahmina';
+// // console.log(name.includs('a'));
+// // console.log(nam.includes('a'));
+// console.log(nam.includes('y'));
+
+const friends = 'rohima, korima';
+console.log(friends.includes('rohima'));
+console.log(friends.includes('jorina'));
